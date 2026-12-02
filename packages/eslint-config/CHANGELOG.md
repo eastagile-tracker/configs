@@ -1,3 +1,9 @@
+## @2digits/eslint-config@5.13.7
+
+### Update the JSDoc plugin and `globals`
+
+Updated `eslint-plugin-jsdoc` to 65.6.3 and `globals` to 17.15.0.
+
 ## @2digits/eslint-config@5.13.6
 
 ### Update the JSDoc plugin and require Node.js 26.14.0

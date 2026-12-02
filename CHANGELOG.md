@@ -1,3 +1,10 @@
+## @2digits/config-monorepo@0.1.29
+
+### Update the workspace tooling
+
+- Updated `@effect/vitest` to `4.2.0`, `@useblacksmith/vitest` to `0.7.2`, `knip` to `6.50.0` and `renovate` to
+  `45.12.1`
+
 ## @2digits/config-monorepo@0.1.28
 
 ### Update the workspace tooling
